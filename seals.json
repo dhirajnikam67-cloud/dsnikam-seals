@@ -1,0 +1,38 @@
+{
+  "sealed_seat_calls": [
+    {
+      "edition": "Edition 1",
+      "compliance_date": "31.12.2026",
+      "sealed_at_ist": "26.11.2026, 10:37 IST",
+      "substations": 27,
+      "opens_after": "30.06.2027",
+      "sha256": "92df8c8c0a07169ad3a1c6c2467efcf74191a153c72de180dc3cb9834f3d7503"
+    },
+    {
+      "edition": "Edition 1",
+      "compliance_date": "30.01.2027",
+      "sealed_at_ist": "26.11.2026, 10:37 IST",
+      "substations": 2,
+      "opens_after": "30.07.2027",
+      "sha256": "eaf166276e08653793e31685e567fc64290258486e95bdbedc05bab4af3663f0"
+    },
+    {
+      "edition": "Edition 2",
+      "compliance_date": "31.12.2026",
+      "sealed_at_ist": "27.11.2026, 11:05 IST",
+      "substations": 27,
+      "opens_after": "30.06.2027",
+      "sha256": "b9c7e9e97f68ea7d29fb6507effb856ed6b4033a88dc8a901a7453e85fa02b2a"
+    },
+    {
+      "edition": "Edition 2",
+      "compliance_date": "30.01.2027",
+      "sealed_at_ist": "27.11.2026, 11:05 IST",
+      "substations": 2,
+      "opens_after": "30.07.2027",
+      "sha256": "826305f20d888fe48c95099c7760bf66c158e67bc3d372c2f751b01a11ec1829"
+    }
+  ],
+  "note": "Each sha256 is computed on the exact sealed file, which opens after its date. Source: CTUIL public records, watch list as of 31.10.2026.",
+  "publisher": "DSN Assure, dsnikam.in"
+}
