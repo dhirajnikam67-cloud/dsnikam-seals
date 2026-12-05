@@ -33,6 +33,17 @@
       "sha256": "826305f20d888fe48c95099c7760bf66c158e67bc3d372c2f751b01a11ec1829"
     }
   ],
-  "note": "Each sha256 is computed on the exact sealed file, which opens after its date. Source: CTUIL public records, watch list as of 31.10.2026.",
-  "publisher": "DSN Assure, dsnikam.in"
+  "note": "Each sha256 is computed on the exact sealed file, which opens after its date. Seat calls: CTUIL public records, watch list as of 31.10.2026. Event forecasts: questions on public regulatory, tender and Gazette events, each resolved from the issuer's own document.",
+  "publisher": "DSN Assure, dsnikam.in",
+  "sealed_event_forecasts": [
+    {
+      "edition": "Edition 1",
+      "questions": 50,
+      "first_resolves": "07.12.2026",
+      "last_resolves": "15.04.2027",
+      "sealed_at_ist": "05.12.2026, 18:02 IST",
+      "opens_after": "15.04.2027",
+      "sha256": "796a124ea93778cbb92637b03a7610dec1e897e11cf918b325493885cd8cd64e"
+    }
+  ]
 }
