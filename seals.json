@@ -45,5 +45,15 @@
       "opens_after": "15.04.2027",
       "sha256": "796a124ea93778cbb92637b03a7610dec1e897e11cf918b325493885cd8cd64e"
     }
+  ],
+  "sealed_document_findings": [
+    {
+      "set": "Set 1",
+      "findings": 17,
+      "documents": "Public tender documents of five live tenders (RfS, standard contracts, amendments)",
+      "sealed_at_ist": "05.12.2026, 20:05 IST",
+      "opens_after": "31.12.2026",
+      "sha256": "ac2036a49eb0db9aa4af544bc916c221fc87b6de1b6eecb34498c74f19de72b3"
+    }
   ]
 }
