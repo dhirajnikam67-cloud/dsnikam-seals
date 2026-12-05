@@ -9,6 +9,14 @@ SHA-256 fingerprints of DSN Assure's Grid Seat forecasts. Each forecast is seale
 | 2 | 31.12.2026 | 27.11.2026, 11:05 | 27 | 30.06.2027 | `b9c7e9e97f68ea7d29fb6507effb856ed6b4033a88dc8a901a7453e85fa02b2a` |
 | 2 | 30.01.2027 | 27.11.2026, 11:05 | 2 | 30.07.2027 | `826305f20d888fe48c95099c7760bf66c158e67bc3d372c2f751b01a11ec1829` |
 
+## Sealed document findings
+
+Defects found in public tender documents (arithmetic, units, definitions, cross-references, conflicts between documents) before the issuer corrects them. Each set is a canonical JSON file (sorted keys, no whitespace) that opens after the date shown and must hash to the fingerprint below.
+
+| Set | Findings | Tenders | Sealed (IST) | Opens after | SHA-256 |
+|---|---|---|---|---|---|
+| 1 | 17 | 5 | 05.12.2026, 20:05 | 31.12.2026 | `ac2036a49eb0db9aa4af544bc916c221fc87b6de1b6eecb34498c74f19de72b3` |
+
 ## Sealed event forecasts
 
 Forecasts of public events in India's power sector (regulations, tenders, Gazette notices, CTUIL lists). Each question resolves from the issuer's own document. The file opens after the date shown and must hash to the fingerprint below.
