@@ -33,4 +33,12 @@ Calls on the auction of surrendered inter-State connectivity under CERC Order 11
 |---|---|---|---|---|---|
 | 1 | 49 | 30.06.2027 | 08.12.2026, 10:21 | 30.06.2027 | `926c091930664a54b6db93f52f539602b526b7b5682af3e5772bab8ec816ef9d` |
 
+## Sealed order-timing calls
+
+Calls on whether the Central Electricity Regulatory Commission issues its order in pending petitions by a fixed date. Each call resolves from the Commission's own orders. The file opens after the date shown and must hash to the fingerprint below.
+
+| Edition | Calls | Resolve by | Sealed (IST) | Opens after | SHA-256 |
+|---|---|---|---|---|---|
+| 1 | 126 | 31.03.2027 | 07.12.2026, 13:48 | 31.03.2027 | `1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9` |
+
 Page: https://dsnikam.in/grid-seats/proof · Machine-readable: `seals.json`
