@@ -75,5 +75,15 @@
       "opens_after": "31.03.2027",
       "sha256": "1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9"
     }
+  ],
+  "sealed_revocation_outcome_calls": [
+    {
+      "edition": "Edition 1",
+      "calls": 12,
+      "resolve_by": "30.06.2027",
+      "sealed_at_ist": "08.12.2026, 12:50 IST",
+      "opens_after": "30.06.2027",
+      "sha256": "8da26514143d7dd123b1ed62bef43a4b0729b682ef76edbfa7b50e4ffe1ac98d"
+    }
   ]
 }
