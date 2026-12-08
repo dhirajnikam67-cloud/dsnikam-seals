@@ -25,4 +25,12 @@ Forecasts of public events in India's power sector (regulations, tenders, Gazett
 |---|---|---|---|---|---|
 | 1 | 50 | 07.12.2026 – 15.04.2027 | 05.12.2026, 18:02 | 15.04.2027 | `796a124ea93778cbb92637b03a7610dec1e897e11cf918b325493885cd8cd64e` |
 
+## Sealed grid seat auction calls
+
+Calls on the auction of surrendered inter-State connectivity under CERC Order 11/SM/2026: whether a seat is auctioned and whether it clears above the base price. Each call resolves from CTUIL's own notices. The file opens after the date shown and must hash to the fingerprint below.
+
+| Edition | Calls | Resolve by | Sealed (IST) | Opens after | SHA-256 |
+|---|---|---|---|---|---|
+| 1 | 49 | 30.06.2027 | 08.12.2026, 10:21 | 30.06.2027 | `926c091930664a54b6db93f52f539602b526b7b5682af3e5772bab8ec816ef9d` |
+
 Page: https://dsnikam.in/grid-seats/proof · Machine-readable: `seals.json`
