@@ -55,5 +55,15 @@
       "opens_after": "31.12.2026",
       "sha256": "ac2036a49eb0db9aa4af544bc916c221fc87b6de1b6eecb34498c74f19de72b3"
     }
+  ],
+  "sealed_seat_auction_calls": [
+    {
+      "edition": "Edition 1",
+      "calls": 49,
+      "resolve_by": "30.06.2027",
+      "sealed_at_ist": "08.12.2026, 10:21 IST",
+      "opens_after": "30.06.2027",
+      "sha256": "926c091930664a54b6db93f52f539602b526b7b5682af3e5772bab8ec816ef9d"
+    }
   ]
 }
