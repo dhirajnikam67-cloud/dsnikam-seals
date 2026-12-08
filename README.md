@@ -41,4 +41,12 @@ Calls on whether the Central Electricity Regulatory Commission issues its order 
 |---|---|---|---|---|---|
 | 1 | 126 | 31.03.2027 | 07.12.2026, 13:48 | 31.03.2027 | `1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9` |
 
+## Sealed revocation outcome calls
+
+Calls on how the Central Electricity Regulatory Commission decides pending disputes over the revocation of inter-State connectivity: whether the connectivity is kept, and whether keeping it carries a payment. Each call resolves from the Commission's own orders. The file opens after the date shown and must hash to the fingerprint below.
+
+| Edition | Calls | Resolve by | Sealed (IST) | Opens after | SHA-256 |
+|---|---|---|---|---|---|
+| 1 | 12 | 30.06.2027 | 08.12.2026, 12:50 | 30.06.2027 | `8da26514143d7dd123b1ed62bef43a4b0729b682ef76edbfa7b50e4ffe1ac98d` |
+
 Page: https://dsnikam.in/grid-seats/proof · Machine-readable: `seals.json`
