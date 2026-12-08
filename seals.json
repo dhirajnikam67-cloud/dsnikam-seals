@@ -65,5 +65,15 @@
       "opens_after": "30.06.2027",
       "sha256": "926c091930664a54b6db93f52f539602b526b7b5682af3e5772bab8ec816ef9d"
     }
+  ],
+  "sealed_order_timing_calls": [
+    {
+      "edition": "Edition 1",
+      "calls": 126,
+      "resolve_by": "31.03.2027",
+      "sealed_at_ist": "07.12.2026, 13:48 IST",
+      "opens_after": "31.03.2027",
+      "sha256": "1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9"
+    }
   ]
 }
