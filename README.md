@@ -24,6 +24,7 @@ Forecasts of public events in India's power sector (regulations, tenders, Gazett
 | Edition | Questions | Resolve between | Sealed (IST) | Opens after | SHA-256 |
 |---|---|---|---|---|---|
 | 1 | 50 | 07.12.2026 – 15.04.2027 | 05.12.2026, 18:02 | 15.04.2027 | `796a124ea93778cbb92637b03a7610dec1e897e11cf918b325493885cd8cd64e` |
+| 2 | 10 | 14.12.2026 – 18.01.2027 | 11.12.2026, 12:06 | 19.01.2027 | `acd40d559c76a7ee7b9f65e7017046430af66aa07185e55c0473f04eb71ffb2f` |
 
 ## Sealed grid seat auction calls
 
@@ -40,6 +41,7 @@ Calls on whether the Central Electricity Regulatory Commission issues its order 
 | Edition | Calls | Resolve by | Sealed (IST) | Opens after | SHA-256 |
 |---|---|---|---|---|---|
 | 1 | 126 | 31.03.2027 | 07.12.2026, 13:48 | 31.03.2027 | `1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9` |
+| 2 | 555 | 31.03.2027 | 11.12.2026, 12:06 | 31.03.2027 | `b0eaf3008bf86e82b57253ec1000e48f6f6edd40046bdb6b7ce8c8453690a360` |
 
 ## Sealed revocation outcome calls
 
