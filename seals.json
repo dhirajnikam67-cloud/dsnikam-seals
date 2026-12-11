@@ -44,6 +44,15 @@
       "sealed_at_ist": "05.12.2026, 18:02 IST",
       "opens_after": "15.04.2027",
       "sha256": "796a124ea93778cbb92637b03a7610dec1e897e11cf918b325493885cd8cd64e"
+    },
+    {
+      "edition": "Edition 2",
+      "questions": 10,
+      "first_resolves": "14.12.2026",
+      "last_resolves": "18.01.2027",
+      "sealed_at_ist": "11.12.2026, 12:06 IST",
+      "opens_after": "19.01.2027",
+      "sha256": "acd40d559c76a7ee7b9f65e7017046430af66aa07185e55c0473f04eb71ffb2f"
     }
   ],
   "sealed_document_findings": [
@@ -74,6 +83,14 @@
       "sealed_at_ist": "07.12.2026, 13:48 IST",
       "opens_after": "31.03.2027",
       "sha256": "1679f9233c61974e7e9ceca91f652afb535799006dba24787d0eb26361a983f9"
+    },
+    {
+      "edition": "Edition 2",
+      "calls": 555,
+      "resolve_by": "31.03.2027",
+      "sealed_at_ist": "11.12.2026, 12:06 IST",
+      "opens_after": "31.03.2027",
+      "sha256": "b0eaf3008bf86e82b57253ec1000e48f6f6edd40046bdb6b7ce8c8453690a360"
     }
   ],
   "sealed_revocation_outcome_calls": [
