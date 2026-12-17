@@ -102,5 +102,16 @@
       "opens_after": "30.06.2027",
       "sha256": "8da26514143d7dd123b1ed62bef43a4b0729b682ef76edbfa7b50e4ffe1ac98d"
     }
+  ],
+  "sealed_power_readiness_calls": [
+    {
+      "edition": "Edition 1",
+      "area": "Maharashtra data-centre campuses",
+      "calls": 4,
+      "resolve_by": "31.12.2028",
+      "sealed_at_ist": "17.12.2026, 12:11 IST",
+      "opens_after": "30.04.2029",
+      "sha256": "5aecfa7c94bbc4507773e9e5c9080043ceee84307f9945ca9b5319a8d5ad3306"
+    }
   ]
 }
