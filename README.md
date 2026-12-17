@@ -51,4 +51,12 @@ Calls on how the Central Electricity Regulatory Commission decides pending dispu
 |---|---|---|---|---|---|
 | 1 | 12 | 30.06.2027 | 08.12.2026, 12:50 | 30.06.2027 | `8da26514143d7dd123b1ed62bef43a4b0729b682ef76edbfa7b50e4ffe1ac98d` |
 
+## Sealed power-readiness calls
+
+Calls on when announced data-centre campuses get grid access and power. Each call resolves from CTUIL's own lists or the regulator's own orders. The file opens after the date shown and must hash to the fingerprint below.
+
+| Edition | Area | Calls | Resolve by | Sealed (IST) | Opens after | SHA-256 |
+|---|---|---|---|---|---|---|
+| 1 | Maharashtra | 4 | 31.12.2028 | 17.12.2026, 12:11 | 30.04.2029 | `5aecfa7c94bbc4507773e9e5c9080043ceee84307f9945ca9b5319a8d5ad3306` |
+
 Page: https://dsnikam.in/grid-seats/proof · Machine-readable: `seals.json`
